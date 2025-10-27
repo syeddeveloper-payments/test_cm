@@ -3,7 +3,7 @@ class PayByUAT {
     private $merchantPrivateKey;
     private $paybyPublicKey;
     private $baseUrl = 'https://api.payby.com/sgs/api/acquire2/placeOrder';
-    private $partnerId = '200017040955'; // Replace with your actual Partner ID
+    private $partnerId = ''; // Replace with your actual Partner ID
 
     public function __construct() {
         // Load the keys
@@ -160,4 +160,5 @@ try {
         echo "<pre>" . print_r($response, true) . "</pre>";
     }
 }
+
 ?>
